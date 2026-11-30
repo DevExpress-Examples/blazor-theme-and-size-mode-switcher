@@ -15,7 +15,7 @@ ol, ul {
     mask-size: cover;
     width: 1rem;
     height: 1rem;
-    background-color: var(--dxds-color-content-neutral-default-rest, var(--bs-body-color, black));
+    background-color: var(--dxds-color-content, var(--bs-body-color, black));
     mask-image: url("../images/theme.svg");
     -webkit-mask-image: url("../images/theme.svg");
     mask-repeat: no-repeat;
@@ -42,9 +42,9 @@ ol, ul {
 
 .themeswitcher-container {
     display: block;
-    --themeswitcher-color-hover: var(--dxds-color-surface-neutral-default-selected, #e9e9e8);
-    --themeswitcher-color-active: var(--dxds-color-surface-neutral-default-hovered, #f4f4f3);
-    --themeswitcher-color-active-hover: var(--dxds-color-surface-neutral-default-selected-hovered, #d3d3d2);
+    --themeswitcher-color-hover: var(--dxds-color-bg-selected, #e9e9e8);
+    --themeswitcher-color-active: var(--dxds-color-bg-hovered, #f4f4f3);
+    --themeswitcher-color-active-hover: var(--dxds-color-bg-selected-hovered, #d3d3d2);
 }
 
 .themeswitcher-container.theme-DefaultDark, .themeswitcher-container.theme-BlazingDark {
@@ -64,7 +64,7 @@ ol, ul {
 
 .themeswitcher-title {
     display: block;
-    background-color: var(--dxds-color-surface-neutral-default-rest, var(--bs-body-bg));
+    background-color: var(--dxds-color-bg, var(--bs-body-bg));
     font-weight: 700;
     font-size: 1.25rem;
     line-height: 100%;
@@ -195,7 +195,7 @@ ol, ul {
 .themeswitcher-container {
     --margin-top: 4.5rem;
     box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
-    background-color: var(--dxds-color-surface-neutral-default-rest, var(--bs-body-bg, white));
+    background-color: var(--dxds-color-bg, var(--bs-body-bg, white));
     position: absolute;
     top: calc(var(--margin-top) + 1px);
     right: 0;
@@ -231,7 +231,7 @@ ol, ul {
 .themeswitcher-custom-color.active .themeswitcher-custom-color-button-icon:after {
     -webkit-mask-image: none;
     mask-image: none;
-    background-color: var(--dxds-primary-90);
+    background-color: var(--dxds-primary-100);
 }
 
 .themeswitcher-custom-color input[type="color"] {
